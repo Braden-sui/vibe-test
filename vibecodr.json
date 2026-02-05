@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "entry": "src/main.tsx",
+  "build": {
+    "mode": "container",
+    "recipe": "vite",
+    "packageManager": "pnpm",
+    "installCommand": "pnpm install --frozen-lockfile",
+    "buildCommand": "pnpm run build",
+    "outputDir": "dist"
+  },
+  "studio": {
+    "allowModuleScripts": false
+  }
+}
